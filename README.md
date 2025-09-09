@@ -1,4 +1,4 @@
-AI-Powered Event Market Research & Cvent Product Recommendation Engine
+AI-Powered Event Market Research &  Product Recommendation Engine
 📌 Overview
 
 This project automates event discovery and product recommendation for companies (e.g., Pfizer).
@@ -82,4 +82,5 @@ Pfizer,Pharmacy Show 2025,"Onsite Solutions, Lead Capture, Event Marketing & Man
 Automates market research for events.
 Provides actionable insights for sales & marketing.
 Reduces manual effort in tracking competitor event participation.
+
 Demonstrates applied GenAI in business intelligence.
